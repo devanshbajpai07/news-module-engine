@@ -1,4 +1,4 @@
-# news-module
+# News Module Engine
 
 **Author:** Devansh Bajpai  
 **License:** MIT
